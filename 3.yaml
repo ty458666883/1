@@ -1,7 +1,7 @@
 proxy-providers:
   provider1:
     type: http
-    url: "https://liangxin.xyz/api/v1/liangxin?OwO=e2bcf9300fdd5d2406c80e2c02decf1a" # 订阅链接
+    url: "https://7777699.xyz/api/v1/owo?OwO=18952ce66d4009b932e25c652fc856db" # 订阅链接
     interval: 86400
     path: "./provider1.yaml" # 配置文件缓存的位置
     health-check:
